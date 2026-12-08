@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelia Meds — Online Pharmacy &amp; Medical Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="top-bar-item">
+          <img src="assets/images/ui-truck.png" alt="Express Delivery" class="ui-img-xs" />
+          Express 30-Min Medicine Delivery
+        </span>
+        <span class="top-pill">100% Genuine &amp; Licensed</span>
+      </div>
+      <div class="top-bar-right">
+        <span class="top-bar-item">Pharmacist Helpline: +91 1800 555 0199</span>
+        <a href="#orders" class="top-bar-link" data-nav="orders">Track Order</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-nav="home">
+        <img src="assets/images/logo-aurelia.png" alt="Aurelia Meds Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Aurelia Meds</span>
+          <span class="brand-sub">Online Pharmacy &amp; Medical Store</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-nav="home">Home</a>
+        <a href="#catalog" class="nav-link" data-nav="catalog">Medicines</a>
+        <a href="#catalog-vitamins" class="nav-link" data-nav="catalog" data-filter-cat="Vitamins &amp; Immunity">Wellness &amp; Vitamins</a>
+        <a href="#catalog-devices" class="nav-link" data-nav="catalog" data-filter-cat="Medical Devices">Medical Devices</a>
+        <a href="#orders" class="nav-link" data-nav="orders">Orders &amp; Refills</a>
+        <a href="#cart" class="nav-link" data-nav="cart">Upload Rx</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-cart" data-nav="cart">
+          <img src="assets/images/ui-cart.png" alt="Cart" class="ui-img-sm" />
+          <span>Cart</span>
+          <span class="cart-badge" id="header-cart-count">2</span>
+        </button>
+        <button type="button" class="btn-primary-dark hide-mobile" data-nav="cart">
+          <img src="assets/images/ui-rx.png" alt="Rx" class="ui-img-sm" />
+          <span>Order with Rx</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Dynamic Content -->
+  <main id="app-main"></main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img src="assets/images/logo-aurelia.png" alt="Aurelia Meds" class="footer-logo" />
+          <span class="footer-brand-name">Aurelia Meds</span>
+        </div>
+        <p class="footer-desc">
+          Licensed online medical store &amp; pharmacy delivering authentic medicines in 30 minutes.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#catalog" data-nav="catalog">Prescription Medicines</a></li>
+          <li><a href="#catalog" data-nav="catalog" data-filter-cat="Vitamins &amp; Immunity">Vitamins &amp; Wellness</a></li>
+          <li><a href="#catalog" data-nav="catalog" data-filter-cat="Medical Devices">Medical Devices</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Pharmacy Services</h4>
+        <ul>
+          <li><a href="#cart" data-nav="cart">Upload Prescription (Rx)</a></li>
+          <li><a href="#orders" data-nav="orders">Monthly Refill Plan</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>24/7 Pharmacist Desk</h4>
+        <p class="footer-phone">+91 1800 555 0199</p>
+        <p class="footer-license">License #PH-90482 &bull; Cold-Chain Certified</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <button type="button" class="mobile-nav-btn active" data-nav="home">
+      <img src="assets/images/ui-home.png" alt="Home" class="ui-img-md" />
+      <span>Home</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-nav="catalog">
+      <img src="assets/images/ui-catalog.png" alt="Catalog" class="ui-img-md" />
+      <span>Catalog</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-nav="cart">
+      <img src="assets/images/ui-rx.png" alt="Upload Rx" class="ui-img-md" />
+      <span>Upload Rx</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-nav="orders">
+      <img src="assets/images/ui-truck.png" alt="Orders" class="ui-img-md" />
+      <span>Orders</span>
+    </button>
+  </nav>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
